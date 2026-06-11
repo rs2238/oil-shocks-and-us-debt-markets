@@ -22,10 +22,10 @@ Data is pulled directly from FRED via the `quantmod` package. Daily values are a
 
 ## Methodology
 
-1. **Stationarity** — ADF tests confirm both log series are I(1); first differencing achieves stationarity.
-2. **ARIMA selection** — Six candidate models fit to Δ log yield; AIC and BIC both select ARIMA(0,1,1). Ljung-Box test (20 lags, p = 0.924) confirms white noise residuals.
-3. **ARIMAX specification** — Δ log Brent added as an exogenous variable at lags 0–3. Lag 0 outperforms all alternatives (ΔAIC = −50.47 vs. baseline); lags 2–3 perform worse than the baseline, ruling out delayed petrodollar transmission.
-4. **Forecast evaluation** — Models retrained on 2000–2022, evaluated on 2023–2024 (24 observations). ARIMAX achieves the lowest RMSE (0.053) and MAE (0.044), reducing forecast error by ~7% and ~10% respectively vs. a random walk.
+1. **Stationarity:** ADF tests confirm both log series are I(1); first differencing achieves stationarity.
+2. **ARIMA selection:** Six candidate models fit to Δ log yield; AIC and BIC both select ARIMA(0,1,1). Ljung-Box test (20 lags, p = 0.924) confirms white noise residuals.
+3. **ARIMAX specification:** Δ log Brent added as an exogenous variable at lags 0–3. Lag 0 outperforms all alternatives (ΔAIC = −50.47 vs. baseline); lags 2–3 perform worse than the baseline, ruling out delayed petrodollar transmission.
+4. **Forecast evaluation:** Models retrained on 2000–2022, evaluated on 2023–2024 (24 observations). ARIMAX achieves the lowest RMSE (0.053) and MAE (0.044), reducing forecast error by ~7% and ~10% respectively vs. a random walk.
 
 ## Results
 
@@ -64,7 +64,7 @@ Data is pulled directly from FRED via the `quantmod` package. Daily values are a
 install.packages(c("quantmod", "zoo", "dplyr", "forecast", "tseries", "lubridate"))
 ```
 
-The script pulls data directly from FRED at runtime — no manual data download required.
+The script pulls data directly from FRED at runtime with no manual data download required.
 
 ## Usage
 
