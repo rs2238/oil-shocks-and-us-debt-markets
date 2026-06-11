@@ -51,13 +51,6 @@ Data is pulled directly from FRED via the `quantmod` package. Daily values are a
 | Intercept | −0.003 | 0.005 | −0.48 | 0.633 |
 | Brent (β) | 0.311 | 0.043 | 7.25 | < 0.001 |
 
-## Repository Structure
-
-```
-├── code.R                              # Full analysis script
-└── oil_shocks_and_us_debt_markets.pdf  # Write-up with figures and discussion
-```
-
 ## Requirements
 
 ```r
